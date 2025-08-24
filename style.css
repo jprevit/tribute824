@@ -1,0 +1,131 @@
+:root{
+    --db-red: rgb(239 68 51);
+}
+
+body{
+    background-color: var(--db-red);
+    margin: 0px;
+    font-family: "Dela Gothic One", sans-serif;
+}
+
+.hero{
+    text-align: center;
+    color: aliceblue;
+
+    img{
+        width: 30vw;
+        border-radius: 50%;
+    }
+}
+
+.hero-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+    position: sticky;
+    top: 0;
+    background-color: var(--db-red);
+    a{
+        color: whitesmoke;
+        text-decoration: none;
+    }
+}
+
+.early-career{
+    background-image: url(assets/KiBlast.png);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.dragonball{
+    background-image: url(assets/BulmaYamchaGokuRed.png);
+    background-position: right;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+    img{
+        height: 50vh;
+    }
+
+    .card{
+        display: block;
+        text-align: start;
+        width: 65vw;
+        margin: 1em;
+        padding: 0.5em;
+        border-radius: 0px;
+        border: 0.2em solid black ;
+
+        h3{
+            background-color: rgba(128, 128, 128, 0.545);
+        }
+
+        p{
+            max-width: 100%;
+        }
+    }
+}
+
+.card{
+    max-width: 35vw;
+    background-color: whitesmoke;
+    border-radius: 8px;
+    display: flex;
+    margin: 2em;
+    padding: 0.5em;
+    align-items: center;
+    justify-content: space-around;
+    gap: 0.5em;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0, 0.5);
+
+    img{
+        height: 25vh;
+    }
+
+    p{
+        max-width: 45%;
+    }
+}
+
+.gallery {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-selectors {
+    display: flex;
+    align-content: space-around;
+    text-align: center;
+    justify-content: center;
+    gap: 2em;
+    width: 100vw;
+}
+
+.gallery-shelf {
+    background-color: whitesmoke;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    padding: 1em;
+}
+
+.gallery-shelf>img {
+    width: 40vw;
+    aspect-ratio: 1/1;
+    border: solid 4px black;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    object-fit: contain;
+    background-color: white;
+}
